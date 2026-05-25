@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Tickets de TI",
+  "description": "Una aplicación minimalista de gestión de tickets de soporte técnico para usuarios y analistas, con base de datos de hoja de cálculo simulada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
